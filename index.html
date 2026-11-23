@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbyte — The team behind LAZULI | Technopreneurship Project</title>
+<meta name="description" content="Orbyte is the team behind LAZULI, a smart tumbler concept. Meet the team, our journey and our product.">
+<meta name="theme-color" content="#eaf3ff">
+<link id="fav" rel="icon" type="image/png" href="assets/images/orbyte-logo.png">
+<link rel="apple-touch-icon" href="assets/images/orbyte-logo.png">
+<script>var _i=new Image();_i.onerror=function(){var f=document.getElementById('fav');f.href='assets/images/LAZULI.png';};_i.src='assets/images/orbyte-logo.png';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&family=Unbounded:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="lg" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".006 .011" numOctaves="2" seed="4" result="n"/><feGaussianBlur in="SourceGraphic" stdDeviation="2.5" result="b"/><feDisplacementMap in="b" in2="n" scale="26" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
+<div class="aurora" aria-hidden="true"></div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<a class="skip" href="#about">Skip to content</a>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
+<div id="loader" role="status" aria-live="polite"><img src="assets/images/orbyte-logo.png" alt="" onerror="this.remove()"><span>Loading Orbyte…</span><i></i></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Orbyte — home"><img src="assets/images/orbyte-logo.png" alt="" onerror="this.remove()"><span>ORBYTE</span></a>
+  <nav id="menu" aria-label="Primary"><a href="#showcase">Project</a><a href="#about">About</a><a href="#team">Team</a><a href="#journey">Journey</a><a href="#pitch">Pitch</a></nav>
+  <a class="pill-btn" href="#pitch">Watch pitch</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+</header>
+
+<main id="top">
+<!-- SIGNATURE SCROLL-DRIVEN EXPLODED VIEW -->
+<section id="showcase" aria-label="LAZULI Smart Tumbler exploded view">
+  <div class="bgword" aria-hidden="true"><span>LAZULI</span></div>
+  <div class="glow g1"></div><div class="glow g2"></div>
+  <span class="bubble" style="left:8%;width:46px;height:46px;animation-duration:17s"></span><span class="bubble" style="left:30%;width:22px;height:22px;animation-duration:12s;animation-delay:-5s"></span><span class="bubble" style="left:52%;width:34px;height:34px;animation-duration:20s;animation-delay:-9s"></span><span class="bubble" style="left:82%;width:58px;height:58px;animation-duration:23s;animation-delay:-3s"></span><span class="bubble" style="left:92%;width:20px;height:20px;animation-duration:14s;animation-delay:-8s"></span>
+  <div class="slot">
+    <div class="panel" id="heroText">
+      <p class="eyebrow">BSIT BA 4103 · Technopreneurship</p>
+      <h1>ORBYTE</h1>
+      <p class="tag">The team behind LAZULI.</p>
+      <p class="lede">We turned an idea about smarter hydration into LAZULI, a smart tumbler concept. Scroll to take it apart and see what we built.</p>
+    </div>
+    <div class="panel" id="pB">
+      <p class="eyebrow">02 · Separating</p><h2>Taking LAZULI apart.</h2>
+      <p class="lede">The handle and lid lift away while the smart display drops down, layer by layer.</p>
+    </div>
+    <div class="panel" id="pC">
+      <p class="eyebrow">03 · Exploded view</p><h2>Every layer, in order.</h2>
+      <ol class="plist" id="plist">
+        <li data-g="cap" tabindex="0"><i>01</i><div><b>Carrying handle</b><em class="chip">Confirmed</em><p>Provides convenient portability.</p></div></li>
+        <li data-g="lid" tabindex="0"><i>02</i><div><b>Lid &amp; sealing ring</b><em class="chip">Visible in render</em><p>Sits between the cap and the body at the opening.</p></div></li>
+        <li data-g="body" tabindex="0"><i>03</i><div><b>Insulated body</b><em class="chip">Confirmed</em><p>Designed to maintain beverage temperature.</p></div></li>
+        <li data-g="display" tabindex="0"><i>04</i><div><b>Smart display</b><em class="chip">Confirmed</em><p>Shows temperature information, with touch controls for power and water.</p></div></li>
+        <li data-g="int" tabindex="0"><i>05</i><div><b>Hydration monitoring</b><em class="chip">Illustrative</em><p>Helps users monitor their water consumption. Internals are conceptual.</p></div></li>
+        <li data-g="base" tabindex="0"><i>06</i><div><b>Base &amp; protective layer</b><em class="chip">Illustrative</em><p>Metal base and bottom layer that close the assembly.</p></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="stagewrap">
+    <div class="float"><div id="stage" class="stage" role="img" aria-label="The LAZULI Smart Tumbler separating into its parts as you scroll">
+      <i id="shadow" class="shadow"></i>
+      <img class="part" data-p="disc"    data-g="base" data-as="-150" data-d="10" style="left:39.26%;top:94.92%;width:25%;z-index:1"      src="assets/components/part-disc.png" alt="">
+      <img class="part" data-p="base"    data-g="base" data-as="-150" data-d="8"  style="left:38.38%;top:91.15%;width:26.76%;z-index:2"   src="assets/components/part-base.png" alt="">
+      <img class="part" data-p="mech"    data-g="int"  data-as="-165" data-d="4"  style="left:38.38%;top:86.59%;width:26.76%;z-index:1"   src="assets/components/part-mech.png" alt="">
+      <img class="part" data-p="pcb"     data-g="int"  data-as="-96"  data-d="6"  style="left:39.45%;top:82.16%;width:24.51%;z-index:1"   src="assets/components/part-pcb.png" alt="">
+      <img class="part" data-p="display" data-g="display" data-as="-6" data-d="12" style="left:38.48%;top:74.87%;width:26.56%;z-index:4"  src="assets/components/part-display.png" alt="">
+      <img class="part" data-p="body"    data-g="body" data-as="0"    data-d="0"  style="left:38.38%;top:29.43%;width:26.27%;z-index:3"   src="assets/components/part-body.png" alt="">
+      <img class="part" data-p="seal"    data-g="lid"  data-as="45"   data-d="14" style="left:41.6%;top:25.91%;width:19.82%;z-index:2"    src="assets/components/part-seal.png" alt="">
+      <img class="part" data-p="plug"    data-g="lid"  data-as="110"  data-d="18" style="left:41.6%;top:18.1%;width:19.92%;z-index:1"     src="assets/components/part-plug.png" alt="">
+      <img class="part" data-p="cap"     data-g="cap"  data-as="190"  data-d="26" style="left:37.01%;top:0;width:26.86%;z-index:5"       src="assets/components/part-cap.png" alt="">
+      <span class="lbl" data-g="cap"     style="--x:63.9;--y:9.1">Handle &amp; lid cap</span>
+      <span class="lbl" data-g="lid"     style="--x:61.5;--y:23.8">Lid &amp; sealing ring</span>
+      <span class="lbl" data-g="body"    style="--x:64.6;--y:52.1">Insulated body</span>
+      <span class="lbl" data-g="display" style="--x:65;--y:78.5">Smart display</span>
+      <span class="lbl" data-g="int"     style="--x:64;--y:86.6">Electronics <em>illustrative</em></span>
+      <span class="lbl" data-g="base"    style="--x:65.1;--y:94.4">Base &amp; protective layer</span>
+    </div></div>
+  </div>
+
+  <p id="note" class="note">Parts shown follow the LAZULI exploded render. Internal electronics are illustrative, not final specifications.</p>
+  <nav class="dots" id="dots" aria-label="Showcase scenes"><button aria-label="Complete product" title="Complete product"></button><button aria-label="Initial disassembly" title="Initial disassembly"></button><button aria-label="Full exploded view" title="Full exploded view"></button><button aria-label="Component showcase" title="Component showcase"></button><button aria-label="Reassembly" title="Reassembly"></button></nav>
+  <div class="badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="cp" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#cp">BSIT BA 4103 • TECHNOPRENEURSHIP • ORBYTE • </textPath></text></svg><img src="assets/components/part-body.png" alt=""></div>
+  <p id="hint" class="hint"><span></span>Scroll to explore</p>
+
+  <figure class="fallback"><img src="assets/images/lazuli-exploded.png" alt="Exploded view of the LAZULI Smart Tumbler: handle and lid, sealing ring, insulated body, smart display, electronics and base"><figcaption>Handle &amp; lid · sealing ring · insulated body · smart display · electronics (illustrative) · base</figcaption></figure>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>Smart Hydration for a Brighter You</span><span>Orbyte</span><span>BSIT BA 4103</span><span>Technopreneurship</span><span>LAZULI</span><span>Smart Hydration for a Brighter You</span><span>Orbyte</span><span>BSIT BA 4103</span><span>Technopreneurship</span><span>LAZULI</span></div></div>
+
+<section id="about" class="sec">
+  <div class="head rv"><p class="eyebrow">About Orbyte</p><h2>One idea.<br>One team.</h2></div>
+  <div class="bento">
+    <div class="b b-mission rv" data-tilt><h3>We are Orbyte, the team behind LAZULI.</h3><p>We took a simple question, how do people stay hydrated, through ideation, market analysis, customer validation and a product pitch.</p></div>
+    <div class="b b-lazuli rv" data-tilt><img src="assets/images/LAZULI.png" alt="LAZULI tumbler" loading="lazy"><h3>LAZULI</h3><p>Smart Hydration for a Brighter You.</p></div>
+    <div class="b b-demo rv"><span class="chip">Concept demo</span><div class="ring" id="ring" style="--p:0"><b id="ml">0</b><span id="goal">/ 2000 ml</span></div><button class="pill-btn solid" id="sip" type="button">+ 250 ml</button><button class="link" id="reset" type="button">Reset</button></div>
+    <div class="b b-stat rv" data-tilt><b data-count="5">5</b><span>Members</span></div>
+    <div class="b b-stat rv" data-tilt><b class="sm">BSIT BA 4103</b><span>Section</span></div>
+    <div class="b b-stat rv" data-tilt><b class="sm">Technopreneurship</b><span>Course</span></div>
+  </div>
+</section>
+
+<section id="team" class="sec">
+  <div class="head rv"><p class="eyebrow">The team</p><h2>Meet Orbyte.</h2><p>BSIT BA 4103 · Technopreneurship. The five of us who researched, designed and pitched LAZULI.</p></div>
+  <div class="grid team">
+    <article class="member rv" data-tilt><div class="av">JA</div><h3>Jared Jeffrey Abellera</h3><p>BSIT BA 4103</p></article>
+    <article class="member rv" data-tilt><div class="av">IC</div><h3>Irish Kaye Cuenca</h3><p>BSIT BA 4103</p></article>
+    <article class="member rv" data-tilt><div class="av">CM</div><h3>Christian Paul Mendoza</h3><p>BSIT BA 4103</p></article>
+    <article class="member rv" data-tilt><div class="av">MP</div><h3>Mica Danah Paris</h3><p>BSIT BA 4103</p></article>
+    <article class="member rv" data-tilt><div class="av">TV</div><h3>Theresa Valiente</h3><p>BSIT BA 4103</p></article>
+  </div>
+</section>
+
+<section id="journey" class="sec alt">
+  <div class="head rv"><p class="eyebrow">Our journey</p><h2>From idea to pitch.</h2><p>Open each stage to see the work behind LAZULI.</p></div>
+  <div class="docs">
+    <details class="doc rv" name="j"><summary><span>01</span>Ideation</summary><div><p>How we generated and chose the idea.</p><a class="pill-btn" href="assets/Activities/Assignment4_OrByte_Ideation.pdf" target="_blank" rel="noopener">Open PDF</a></div></details>
+    <details class="doc rv" name="j"><summary><span>02</span>Market analysis</summary><div><p>Who the market is and where LAZULI fits.</p><a class="pill-btn" href="assets/Activities/LAZULI_Assignment_7.2_Market_Analysis_and....pdf" target="_blank" rel="noopener">Open PDF</a></div></details>
+    <details class="doc rv" name="j"><summary><span>03</span>Customer validation</summary><div><p>What we asked customers and what we learned.</p><a class="pill-btn" href="assets/Activities/OrByte_CustomerValidation.pdf" target="_blank" rel="noopener">Open PDF</a></div></details>
+    <details class="doc rv" name="j"><summary><span>04</span>Findings</summary><div><img src="assets/Activities/FINDINGS.png" alt="Summary of Orbyte's research findings" loading="lazy"></div></details>
+    <details class="doc rv" name="j"><summary><span>05</span>Persona</summary><div><img src="assets/Activities/Persona.png" alt="Orbyte's target customer persona" loading="lazy"></div></details>
+  </div>
+</section>
+
+<section id="product" class="sec split">
+  <div class="shot rv"><img src="assets/images/LAZULI.png" alt="LAZULI tumbler body in white and blue with the planetary logo" loading="lazy"></div>
+  <div class="rv"><p class="eyebrow">Our product</p><h2>LAZULI Smart Tumbler.</h2>
+    <p>White and metallic silver, blue accents, a blue carrying handle and a smart display. Proposed capabilities:</p>
+    <ul class="specs"><li><b>Track water intake</b>Water consumption monitoring</li><li><b>Remaining water</b>See how much is left at a glance</li><li><b>Temperature display</b>Bottom display with touch controls</li><li><b>Weather-based hydration</b>Hydration information that follows the weather</li><li><b>Double-wall vacuum insulation</b>Stainless steel, built to maintain temperature</li></ul></div>
+</section>
+
+<section id="pitch" class="sec">
+  <div class="head rv"><p class="eyebrow">Product pitch</p><h2>Watch our pitch.</h2></div>
+  <div class="video rv"><video controls preload="metadata" playsinline src="assets/Activities/product%20pitch.mp4">Your browser can't play this video. <a href="assets/Activities/product%20pitch.mp4">Download it</a>.</video></div>
+</section>
+
+<div class="wave" aria-hidden="true"></div>
+
+<section id="cta" class="sec">
+  <div class="cta rv">
+    <div><h2>Smart Hydration<br>for a Brighter You.</h2><p>That is what Orbyte set out to build.</p><a class="pill-btn solid" href="#showcase">Explore LAZULI again</a></div>
+    <img src="assets/images/LAZULI.png" alt="" loading="lazy">
+  </div>
+</section>
+</main>
+<footer class="foot"><div class="mega" aria-hidden="true">ORBYTE</div><span>© 2026 Orbyte · BSIT BA 4103 · Technopreneurship</span><span>LAZULI is a concept product. Features shown are proposed.</span></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script>window.gsap&&window.ScrollTrigger||document.write('<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"><\/script><script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"><\/script>')</script>
+<script src="js/main.js"></script>
+</body>
+</html>
