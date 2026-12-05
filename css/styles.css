@@ -98,7 +98,7 @@ h2{font-size:clamp(2rem,4.6vw,3.6rem);font-weight:300;line-height:1.1;letter-spa
 .specs li{padding:14px 0;border-top:1px solid var(--ice2);color:var(--ink)}.specs b{display:block;color:var(--navy);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
 .two h2{margin-bottom:1rem}.two>div{padding:clamp(24px,4vw,44px);border-radius:32px;background:rgba(255,255,255,.7);border:1px solid #fff}
 .cta-section{max-width:none;width:100%;padding:clamp(74px,10vw,136px) 6vw;background:linear-gradient(180deg,#f7faff 0%,#eaf3ff 24%,#eaf3ff 76%,#f7faff 100%);position:relative;isolation:isolate;overflow:hidden}
-.cta-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(234,243,255,.94) 0%,rgba(234,243,255,.76) 25%,rgba(234,243,255,.22) 50%,rgba(234,243,255,.12) 78%,rgba(234,243,255,.48) 100%),url("../assets/images/LAZULI-CTA-BG.png");background-size:cover,140% auto;background-position:center,62% 52%;background-repeat:no-repeat;opacity:.76;-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 85%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0%,#000 15%,#000 85%,transparent 100%)}
+.cta-section:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(234,243,255,.94) 0%,rgba(234,243,255,.76) 25%,rgba(234,243,255,.22) 50%,rgba(234,243,255,.12) 78%,rgba(234,243,255,.48) 100%),url("../assets/images/LAZULI-CTA-BG.png");background-size:cover,140% auto;background-position:center,62% 52%;background-repeat:no-repeat;opacity:.76;-webkit-mask-image:radial-gradient(ellipse 110% 95% at 52% 50%,#000 34%,rgba(0,0,0,.9) 54%,rgba(0,0,0,.45) 77%,transparent 100%);mask-image:radial-gradient(ellipse 110% 95% at 52% 50%,#000 34%,rgba(0,0,0,.9) 54%,rgba(0,0,0,.45) 77%,transparent 100%)}
 .cta{position:relative;max-width:1240px;margin:0 auto;display:flex;align-items:center;min-height:clamp(340px,42vw,500px)}
 .cta-card{max-width:560px;padding:clamp(28px,4.5vw,50px);border-radius:36px;color:#fff;background:linear-gradient(135deg,rgba(10,31,68,.8),rgba(1,86,188,.56));backdrop-filter:blur(16px) saturate(1.35);-webkit-backdrop-filter:blur(16px) saturate(1.35);border:1px solid rgba(255,255,255,.32);box-shadow:0 28px 70px rgba(10,31,68,.28),inset 1px 1px 0 rgba(255,255,255,.35)}
 .cta-card p{color:#dcebff;margin:1rem 0 1.65rem}
@@ -106,7 +106,7 @@ h2{font-size:clamp(2rem,4.6vw,3.6rem);font-weight:300;line-height:1.1;letter-spa
 .cta-liquid-wrap{position:relative;display:inline-block;max-width:100%}
 .cta-heading{position:relative;z-index:1;margin:0}
 .cta-liquid-wrap.liquid-active .cta-heading{color:transparent;-webkit-text-fill-color:transparent}
-.cta-liquid-canvas{position:absolute;z-index:2;pointer-events:none;display:block}
+.cta-liquid-canvas{position:absolute;z-index:2;width:0;height:0;pointer-events:none;display:block}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:26px 6vw;font-size:.78rem;color:var(--ink);border-top:1px solid var(--ice2)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 [data-tilt]{transition:transform .25s ease,box-shadow .25s,opacity .8s}[data-tilt].tilting{box-shadow:0 24px 60px rgba(1,86,188,.16)}
@@ -381,3 +381,19 @@ h2{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:400;line-height:1.14;letter-sp
 .no-anim .part[data-p=pcb],.no-anim .part[data-p=mech]{opacity:1}
 .no-anim .float{animation:none}.no-anim .fallback,.no-anim .dots,.no-anim .hint,.no-anim .note,.no-anim .badge{display:none}
 @media(max-width:760px){.no-anim #showcase{grid-template-columns:1fr}.no-anim .stagewrap{height:70svh}.no-anim #pC .plist{position:static}.no-anim .plist li:not(.on){display:flex}}
+
+@media(max-width:760px){
+  .stagewrap{top:54%;height:min(70svh,135vw)}
+  .slot,.panel{min-width:0}
+  #heroText .eyebrow{margin-bottom:.4rem}
+  #heroText h1{font-size:clamp(2.2rem,10vw,2.8rem)}
+  #heroText .tag{margin:.5rem 0 .6rem}
+  #heroText .lede{font-size:.88rem;line-height:1.4}
+  .no-anim #showcase{grid-template-columns:minmax(0,1fr);gap:24px;padding:96px 5vw 40px}
+  .no-anim .slot{display:contents}
+  .no-anim #heroText{grid-row:1}
+  .no-anim .stagewrap{grid-row:2;height:min(60svh,130vw);max-width:100%;min-width:0}
+  .no-anim #pC{grid-row:3}
+  .no-anim .panel{min-width:0;padding-top:0}
+  .mega{font-size:clamp(2.4rem,15vw,4.2rem)}
+}
