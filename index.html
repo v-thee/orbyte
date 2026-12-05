@@ -94,7 +94,17 @@
   <div class="head rv"><p class="eyebrow">About Orbyte</p><h2>One idea.<br>One team.</h2></div>
   <div class="bento">
     <div class="b b-mission rv" data-tilt><h3>We are Orbyte, the team behind LAZULI.</h3><p>We took a simple question, how do people stay hydrated, through ideation, market analysis, customer validation and a product pitch.</p></div>
-    <div class="b b-lazuli rv" data-tilt><img src="assets/images/LAZULI.png" alt="LAZULI tumbler" loading="lazy"><h3>LAZULI</h3><p>Smart Hydration for a Brighter You.</p></div>
+    <div class="b b-lazuli rv" data-tilt>
+      <div class="tumbler-stage tumbler-stage--bento">
+        <div class="tumbler-scroll" data-tumbler-scroll="about">
+          <div class="tumbler-float">
+            <img src="assets/images/LAZULI.png" alt="LAZULI tumbler" loading="lazy">
+          </div>
+        </div>
+        <i class="tumbler-shadow" aria-hidden="true"></i>
+      </div>
+      <h3>LAZULI</h3><p>Smart Hydration for a Brighter You.</p>
+    </div>
     <div class="b b-demo rv"><span class="chip">Concept demo</span><div class="ring" id="ring" style="--p:0"><b id="ml">0</b><span id="goal">/ 2000 ml</span></div><button class="pill-btn solid" id="sip" type="button">+ 250 ml</button><button class="link" id="reset" type="button">Reset</button></div>
     <div class="b b-stat rv" data-tilt><b data-count="5">5</b><span>Members</span></div>
     <div class="b b-stat rv" data-tilt><b class="sm">BSIT BA 4103</b><span>Section</span></div>
@@ -114,38 +124,284 @@
 </section>
 
 <section id="journey" class="sec alt">
-  <div class="head rv"><p class="eyebrow">Our journey</p><h2>From idea to pitch.</h2><p>Open each stage to see the work behind LAZULI.</p></div>
-  <div class="docs">
-    <details class="doc rv" name="j"><summary><span>01</span>Ideation</summary><div><p>How we generated and chose the idea.</p><a class="pill-btn" href="assets/Activities/Assignment4_OrByte_Ideation.pdf" target="_blank" rel="noopener">Open PDF</a></div></details>
-    <details class="doc rv" name="j"><summary><span>02</span>Market analysis</summary><div><p>Who the market is and where LAZULI fits.</p><a class="pill-btn" href="assets/Activities/LAZULI_Assignment_7.2_Market_Analysis_and....pdf" target="_blank" rel="noopener">Open PDF</a></div></details>
-    <details class="doc rv" name="j"><summary><span>03</span>Customer validation</summary><div><p>What we asked customers and what we learned.</p><a class="pill-btn" href="assets/Activities/OrByte_CustomerValidation.pdf" target="_blank" rel="noopener">Open PDF</a></div></details>
-    <details class="doc rv" name="j"><summary><span>04</span>Findings</summary><div><img src="assets/Activities/FINDINGS.png" alt="Summary of Orbyte's research findings" loading="lazy"></div></details>
-    <details class="doc rv" name="j"><summary><span>05</span>Persona</summary><div><img src="assets/Activities/Persona.png" alt="Orbyte's target customer persona" loading="lazy"></div></details>
+  <div class="head journey-head rv">
+    <div>
+      <p class="eyebrow">Our journey</p>
+      <h2>From idea to pitch.</h2>
+      <p>Explore each stage of how Orbyte researched, validated, and designed LAZULI. Open any document or visual directly here.</p>
+    </div>
+    <div class="j-counter" aria-live="polite"><b id="jCounterCur">01</b><span>/ 05</span></div>
+  </div>
+
+  <!-- Timeline stage stepper -->
+  <div class="j-stepper rv" role="tablist" aria-label="Journey stages">
+    <div class="j-track" aria-hidden="true"><i id="jProgress"></i></div>
+    <button class="j-step on" type="button" role="tab" aria-selected="true" data-index="0"><span>01</span><em>Ideation</em></button>
+    <button class="j-step" type="button" role="tab" aria-selected="false" data-index="1"><span>02</span><em>Market analysis</em></button>
+    <button class="j-step" type="button" role="tab" aria-selected="false" data-index="2"><span>03</span><em>Customer validation</em></button>
+    <button class="j-step" type="button" role="tab" aria-selected="false" data-index="3"><span>04</span><em>Findings</em></button>
+    <button class="j-step" type="button" role="tab" aria-selected="false" data-index="4"><span>05</span><em>Persona</em></button>
+  </div>
+
+  <!-- Center-focus interactive carousel -->
+  <div class="j-carousel rv" id="journeyCarousel" aria-roledescription="carousel" aria-label="Orbyte journey stages">
+    <button class="j-arrow j-prev" id="jPrev" type="button" aria-label="Previous journey stage">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+
+    <div class="j-viewport" id="jViewport">
+      <div class="j-rail" id="jRail">
+        <!-- Stage 01: Ideation (PDF) -->
+        <article class="j-card on" data-index="0" data-file="assets/Activities/Assignment4_OrByte_Ideation.pdf" data-type="pdf" data-title="Ideation" data-stage="Stage 01">
+          <div class="j-card-top">
+            <span class="j-num">01</span>
+            <span class="chip">PDF Document</span>
+          </div>
+          <div class="j-preview j-preview--doc" role="button" tabindex="0" aria-label="Preview Ideation PDF">
+            <div class="doc-sheet">
+              <div class="doc-sheet-head">
+                <span class="doc-sheet-tag">ORBYTE · STAGE 01</span>
+                <span class="doc-sheet-badge">PDF</span>
+              </div>
+              <div class="doc-sheet-title">Ideation &amp; Concept Selection</div>
+              <div class="doc-sheet-lines" aria-hidden="true"><i></i><i></i><i class="short"></i></div>
+              <div class="doc-sheet-meta">Assignment4_OrByte_Ideation.pdf</div>
+            </div>
+            <span class="j-preview-hint">Click to preview PDF</span>
+          </div>
+          <div class="j-card-body">
+            <h3>Ideation</h3>
+            <p>How we generated and chose the idea.</p>
+            <div class="j-actions">
+              <button class="pill-btn solid j-open" type="button">Preview PDF</button>
+              <a class="j-dl" href="assets/Activities/Assignment4_OrByte_Ideation.pdf" download aria-label="Download Ideation PDF" title="Download PDF">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Stage 02: Market analysis (PDF) -->
+        <article class="j-card" data-index="1" data-file="assets/Activities/LAZULI_Assignment_7.2_Market_Analysis.docx.pdf" data-type="pdf" data-title="Market analysis" data-stage="Stage 02">
+          <div class="j-card-top">
+            <span class="j-num">02</span>
+            <span class="chip">PDF Document</span>
+          </div>
+          <div class="j-preview j-preview--doc" role="button" tabindex="0" aria-label="Preview Market analysis PDF">
+            <div class="doc-sheet">
+              <div class="doc-sheet-head">
+                <span class="doc-sheet-tag">LAZULI · STAGE 02</span>
+                <span class="doc-sheet-badge">PDF</span>
+              </div>
+              <div class="doc-sheet-title">Market Analysis &amp; Positioning</div>
+              <div class="doc-sheet-lines" aria-hidden="true"><i></i><i></i><i class="short"></i></div>
+              <div class="doc-sheet-meta">LAZULI_Assignment_7.2_Market_Analysis.docx.pdf</div>
+            </div>
+            <span class="j-preview-hint">Click to preview PDF</span>
+          </div>
+          <div class="j-card-body">
+            <h3>Market analysis</h3>
+            <p>Who the market is and where LAZULI fits.</p>
+            <div class="j-actions">
+              <button class="pill-btn solid j-open" type="button">Preview PDF</button>
+              <a class="j-dl" href="assets/Activities/LAZULI_Assignment_7.2_Market_Analysis.docx.pdf" download aria-label="Download Market analysis PDF" title="Download PDF">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Stage 03: Customer validation (PDF) -->
+        <article class="j-card" data-index="2" data-file="assets/Activities/OrByte_CustomerValidation.pdf" data-type="pdf" data-title="Customer validation" data-stage="Stage 03">
+          <div class="j-card-top">
+            <span class="j-num">03</span>
+            <span class="chip">PDF Document</span>
+          </div>
+          <div class="j-preview j-preview--doc" role="button" tabindex="0" aria-label="Preview Customer validation PDF">
+            <div class="doc-sheet">
+              <div class="doc-sheet-head">
+                <span class="doc-sheet-tag">ORBYTE · STAGE 03</span>
+                <span class="doc-sheet-badge">PDF</span>
+              </div>
+              <div class="doc-sheet-title">Customer Validation Survey &amp; Insights</div>
+              <div class="doc-sheet-lines" aria-hidden="true"><i></i><i></i><i class="short"></i></div>
+              <div class="doc-sheet-meta">OrByte_CustomerValidation.pdf</div>
+            </div>
+            <span class="j-preview-hint">Click to preview PDF</span>
+          </div>
+          <div class="j-card-body">
+            <h3>Customer validation</h3>
+            <p>What we asked customers and what we learned.</p>
+            <div class="j-actions">
+              <button class="pill-btn solid j-open" type="button">Preview PDF</button>
+              <a class="j-dl" href="assets/Activities/OrByte_CustomerValidation.pdf" download aria-label="Download Customer validation PDF" title="Download PDF">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Stage 04: Findings (PNG) -->
+        <article class="j-card" data-index="3" data-file="assets/Activities/FINDINGS.png" data-type="image" data-title="Findings" data-stage="Stage 04">
+          <div class="j-card-top">
+            <span class="j-num">04</span>
+            <span class="chip">Visual · PNG</span>
+          </div>
+          <div class="j-preview j-preview--img" role="button" tabindex="0" aria-label="View Findings image in full size">
+            <img src="assets/Activities/FINDINGS.png" alt="Summary of Orbyte's research findings" loading="lazy">
+            <span class="j-preview-hint">Click to expand</span>
+          </div>
+          <div class="j-card-body">
+            <h3>Findings</h3>
+            <p>Summary of Orbyte's research findings.</p>
+            <div class="j-actions">
+              <button class="pill-btn solid j-open" type="button">View Image</button>
+              <a class="j-dl" href="assets/Activities/FINDINGS.png" download aria-label="Download Findings image" title="Download PNG">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Stage 05: Persona (PNG) -->
+        <article class="j-card" data-index="4" data-file="assets/Activities/Persona.png" data-type="image" data-title="Persona" data-stage="Stage 05">
+          <div class="j-card-top">
+            <span class="j-num">05</span>
+            <span class="chip">Visual · PNG</span>
+          </div>
+          <div class="j-preview j-preview--img" role="button" tabindex="0" aria-label="View Persona image in full size">
+            <img src="assets/Activities/Persona.png" alt="Orbyte's target customer persona" loading="lazy">
+            <span class="j-preview-hint">Click to expand</span>
+          </div>
+          <div class="j-card-body">
+            <h3>Persona</h3>
+            <p>Orbyte's target customer persona.</p>
+            <div class="j-actions">
+              <button class="pill-btn solid j-open" type="button">View Image</button>
+              <a class="j-dl" href="assets/Activities/Persona.png" download aria-label="Download Persona image" title="Download PNG">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <button class="j-arrow j-next" id="jNext" type="button" aria-label="Next journey stage">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <!-- Pagination pills -->
+  <div class="j-pills rv" id="jPills" role="tablist" aria-label="Carousel pagination">
+    <button class="j-pill on" type="button" data-index="0" aria-label="Go to Stage 01: Ideation"></button>
+    <button class="j-pill" type="button" data-index="1" aria-label="Go to Stage 02: Market analysis"></button>
+    <button class="j-pill" type="button" data-index="2" aria-label="Go to Stage 03: Customer validation"></button>
+    <button class="j-pill" type="button" data-index="3" aria-label="Go to Stage 04: Findings"></button>
+    <button class="j-pill" type="button" data-index="4" aria-label="Go to Stage 05: Persona"></button>
   </div>
 </section>
 
 <section id="product" class="sec split">
-  <div class="shot rv"><img src="assets/images/LAZULI.png" alt="LAZULI tumbler body in white and blue with the planetary logo" loading="lazy"></div>
+  <div class="shot rv" id="productShot">
+    <div class="shot-glow" aria-hidden="true"></div>
+    <div class="tumbler-stage tumbler-stage--product">
+      <div class="tumbler-scroll" data-tumbler-scroll="product">
+        <div class="tumbler-float">
+          <img src="assets/images/LAZULI.png" alt="LAZULI tumbler body in white and blue with the planetary logo" loading="lazy">
+        </div>
+      </div>
+      <i class="tumbler-shadow" aria-hidden="true"></i>
+    </div>
+  </div>
   <div class="rv"><p class="eyebrow">Our product</p><h2>LAZULI Smart Tumbler.</h2>
     <p>White and metallic silver, blue accents, a blue carrying handle and a smart display. Proposed capabilities:</p>
     <ul class="specs"><li><b>Track water intake</b>Water consumption monitoring</li><li><b>Remaining water</b>See how much is left at a glance</li><li><b>Temperature display</b>Bottom display with touch controls</li><li><b>Weather-based hydration</b>Hydration information that follows the weather</li><li><b>Double-wall vacuum insulation</b>Stainless steel, built to maintain temperature</li></ul></div>
 </section>
 
 <section id="pitch" class="sec">
-  <div class="head rv"><p class="eyebrow">Product pitch</p><h2>Watch our pitch.</h2></div>
-  <div class="video rv"><video controls preload="metadata" playsinline src="assets/Activities/product%20pitch.mp4">Your browser can't play this video. <a href="assets/Activities/product%20pitch.mp4">Download it</a>.</video></div>
+  <div class="head pitch-head rv">
+    <p class="eyebrow">Product pitch</p>
+    <h2>Watch our pitch.</h2>
+    <p>See how Orbyte presents the LAZULI smart tumbler concept from problem to product.</p>
+  </div>
+  <div class="pitch-stage rv">
+    <div class="pitch-glow" aria-hidden="true"></div>
+    <div class="pitch-frame">
+      <div class="pitch-topbar">
+        <div class="pitch-brand">
+          <span class="pitch-dot" aria-hidden="true"></span>
+          <span>ORBYTE · LAZULI Pitch Presentation</span>
+        </div>
+        <div class="pitch-meta">
+          <span class="chip">BSIT BA 4103</span>
+          <span class="pitch-dur" id="pitchDur">HD Video</span>
+        </div>
+      </div>
+      <div class="video">
+        <video id="pitchVideo" controls preload="metadata" playsinline src="assets/Activities/product%20pitch.mp4">Your browser can't play this video. <a href="assets/Activities/product%20pitch.mp4">Download it</a>.</video>
+      </div>
+      <div class="pitch-foot">
+        <span>Technopreneurship Product Pitch</span>
+        <a class="pitch-dl" href="assets/Activities/product%20pitch.mp4" download>Download MP4</a>
+      </div>
+    </div>
+  </div>
 </section>
 
 <div class="wave" aria-hidden="true"></div>
 
-<section id="cta" class="sec">
+<section id="cta" class="sec cta-section">
   <div class="cta rv">
-    <div><h2>Smart Hydration<br>for a Brighter You.</h2><p>That is what Orbyte set out to build.</p><a class="pill-btn solid" href="#showcase">Explore LAZULI again</a></div>
-    <img src="assets/images/LAZULI.png" alt="" loading="lazy">
+    <div class="cta-card">
+      <div class="cta-liquid-wrap" id="ctaLiquidWrap">
+        <h2 class="cta-heading" id="ctaHeading">Smart Hydration<br>for a Brighter You.</h2>
+        <canvas class="cta-liquid-canvas" id="ctaLiquidCanvas" aria-hidden="true"></canvas>
+      </div>
+      <p>That is what Orbyte set out to build.</p>
+      <a class="pill-btn solid" href="#showcase">Explore LAZULI again</a>
+    </div>
   </div>
 </section>
 </main>
 <footer class="foot"><div class="mega" aria-hidden="true">ORBYTE</div><span>© 2026 Orbyte · BSIT BA 4103 · Technopreneurship</span><span>LAZULI is a concept product. Features shown are proposed.</span></footer>
+
+<!-- Built-in Journey File Preview Modal -->
+<div class="j-modal" id="fileModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="j-modal-backdrop" id="modalBackdrop"></div>
+  <div class="j-modal-dialog" role="document">
+    <header class="j-modal-head">
+      <div class="j-modal-meta">
+        <span class="chip" id="modalStage">Stage 01</span>
+        <h3 id="modalTitle">Document Preview</h3>
+        <span class="j-modal-type" id="modalType">PDF</span>
+      </div>
+      <div class="j-modal-tools">
+        <div class="j-zoom-tools" id="modalZoomTools" hidden>
+          <button class="j-tool-btn" id="zoomOut" type="button" aria-label="Zoom out">−</button>
+          <button class="j-tool-btn j-zoom-val" id="zoomReset" type="button" aria-label="Reset zoom">Fit</button>
+          <button class="j-tool-btn" id="zoomIn" type="button" aria-label="Zoom in">+</button>
+        </div>
+        <a class="pill-btn j-modal-dl" id="modalDownload" href="#" download>Download</a>
+        <button class="j-modal-close" id="modalClose" type="button" aria-label="Close preview">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </header>
+    <div class="j-modal-body" id="modalBody">
+      <div class="j-modal-loading" id="modalLoading" hidden>
+        <i aria-hidden="true"></i>
+        <span>Loading preview…</span>
+      </div>
+      <div class="j-modal-stage" id="modalStageContent"></div>
+    </div>
+    <footer class="j-modal-foot">
+      <button class="j-modal-nav" id="modalPrev" type="button">← Previous</button>
+      <span class="j-modal-pos" id="modalPos">1 / 5</span>
+      <button class="j-modal-nav" id="modalNext" type="button">Next →</button>
+    </footer>
+  </div>
+</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
