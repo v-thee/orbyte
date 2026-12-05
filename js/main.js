@@ -83,7 +83,7 @@
     gsap.registerPlugin(ScrollTrigger);
     const stage = $('#stage'), shadow = $('#shadow'), show = $('#showcase'), note = $('#note');
     const U = () => stage.clientHeight / 1536;
-    const order = ['cap', 'body', 'display', 'int'], scenes = [0, 15, 35, 65, 85];
+    const order = ['cap', 'lid', 'body', 'display', 'int', 'base'], scenes = [0, 15, 35, 65, 85];
     const lbls = $$('.lbl'), lis = $$('#plist li'), dots = $$('#dots button'); let hover = null, lastKey = '', lastScene = -1, pct = 0;
     const W = { cap: 0, plug: 1.5, seal: 3, body: 0, display: 0, pcb: 1.5, mech: 3, base: 4.5, disc: 6 };   // separation cascade
     const P = {}; parts.forEach(el => P[el.dataset.p] = { el, as: +el.dataset.as, d: +el.dataset.d, w: W[el.dataset.p], setX: gsap.quickSetter(el, 'x', 'px') });
@@ -115,7 +115,7 @@
 
 
     function render() {
-      const s = pct >= 65 && pct < 85 ? Math.min(3, Math.floor((pct - 65) / 5)) : -1;
+      const s = pct >= 65 && pct < 85 ? Math.min(order.length - 1, Math.floor((pct - 65) * order.length / 20)) : -1;
       const inspect = pct >= 37 && pct < 85, labelsOn = pct >= 58 && pct < 87;
       const g = inspect && hover ? hover : (s >= 0 ? order[s] : null);
       show.classList.toggle('labels-on', labelsOn); show.classList.toggle('inspect', inspect);
