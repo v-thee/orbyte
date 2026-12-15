@@ -228,6 +228,23 @@
     if (pitchVideo.readyState >= 1) setDur();
   }
 
+  /* ---------- fit application video frame to its native orientation ---------- */
+  const appVideo = $('.application-video-player'), appVideoFrame = $('.application-video-frame');
+  if (appVideo && appVideoFrame) {
+    const fitAppVideo = () => {
+      if (!appVideo.videoWidth || !appVideo.videoHeight) return;
+      const maxHeight = Math.min(innerHeight * .84, 1000);
+      const maxWidth = Math.min(520, appVideoFrame.parentElement.clientWidth);
+      const scale = Math.min(maxWidth / appVideo.videoWidth, maxHeight / appVideo.videoHeight);
+      appVideoFrame.style.width = `${Math.round(appVideo.videoWidth * scale)}px`;
+      appVideoFrame.style.height = `${Math.round(appVideo.videoHeight * scale)}px`;
+      appVideoFrame.style.aspectRatio = `${appVideo.videoWidth} / ${appVideo.videoHeight}`;
+    };
+    appVideo.addEventListener('loadedmetadata', fitAppVideo);
+    addEventListener('resize', fitAppVideo);
+    if (appVideo.readyState >= 1) fitAppVideo();
+  }
+
   /* ---------- journey interactive carousel & built-in file preview modal ---------- */
   (() => {
     const carousel = $('#journeyCarousel'), viewport = $('#jViewport'), rail = $('#jRail');
