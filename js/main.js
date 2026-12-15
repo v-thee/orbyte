@@ -72,6 +72,36 @@
   $('#sip').addEventListener('click', e => { ml = Math.min(2000, ml + 250); setMl(); ripple(e.clientX, e.clientY, 1.5); });
   $('#reset').addEventListener('click', () => { ml = 0; setMl(); });
 
+  /* ---------- shared image lightbox ---------- */
+  (() => {
+    const lightbox = $('#lightbox'), dialog = $('#lightboxDialog'), image = $('#lightboxImage'), closeBtn = $('#lightboxClose');
+    if (!lightbox || !dialog || !image || !closeBtn) return;
+    let lastFocus = null;
+    const openLightbox = trigger => {
+      lastFocus = trigger;
+      image.src = trigger.dataset.lightboxSrc || '';
+      image.alt = trigger.dataset.lightboxAlt || 'Orbyte image preview';
+      lightbox.classList.add('open');
+      lightbox.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('lightbox-open');
+      setTimeout(() => closeBtn.focus(), 40);
+    };
+    const closeLightbox = () => {
+      if (!lightbox.classList.contains('open')) return;
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+      document.body.classList.remove('lightbox-open');
+      image.removeAttribute('src');
+      if (lastFocus) lastFocus.focus();
+    };
+    $$('.lightbox-trigger').forEach(trigger => trigger.addEventListener('click', () => openLightbox(trigger)));
+    closeBtn.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    addEventListener('keydown', e => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  })();
+
   /* ---------- exploded view ---------- */
   const parts = $$('.part');
   const loaded = Promise.all(parts.map(i => i.decode ? i.decode() : new Promise((ok, no) => { i.onload = ok; i.onerror = no; })));
